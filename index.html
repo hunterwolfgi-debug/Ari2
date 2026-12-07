@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <script> alert ('Bienvenidos a Artesanias Mousilly');</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artesanias Mousilly</title>
+    <link rel="icon" href="G:\Html 5to B3\cat.png" type="image/png">
+    
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #8AFC88;
+            color: #000;
+            font-family: Georgia, serif;
+            text-align: center;
+        }
+
+        .container {
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        .header,
+        footer {
+            background-color:#F5275E;
+            color: #fff;
+            padding: 24px;
+        }
+
+        .header {
+            border-bottom: 5px solid #6C0485;
+        }
+
+        .perfil {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 16px;
+            overflow: hidden;
+            border-radius: 50%;
+        }
+
+        .perfil img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        nav {
+            padding: 12px;
+            background-color: #F0FC88;
+        }
+
+        nav a {
+            margin: 0 5px;
+        }
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        section {
+            width: 100%;
+            padding: 18px;
+            background-color: #FFA8C5;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        section img,
+        section video {
+            max-width: 100%;
+            height: auto;
+        }
+
+        ul {
+            display: inline-block;
+            text-align: left;
+        }
+
+        footer {
+            margin-top: 20px;
+        }
+        section h2 {
+            text-align: center;
+        }
+
+        section p {
+            max-width: 100ch;
+            margin: 0 auto 1em;
+            line-height: 1.6;
+        }
+
+        section p.justificado {
+            text-align: justify;
+        }
+       
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <header class="header">
+            <div class="perfil">
+                <img src="Perfil.jpeg" alt="Foto de perfil">
+            </div>
+
+            <h1>Artesanias Mousilly</h1>
+            <p><em>Hecho a mano, hecho con amor.</em></p>
+        </header>
+
+        <nav>
+            <a href="#seccion1">Presentación</a> |
+            <a href="#seccion2">Materiales</a> |
+            <a href="#seccion3">Creación</a> |
+            <a href="#seccion4">Proyectos</a>
+        </nav>
+
+        <main class="content">
+            <section>
+                <h2 id="seccion1">Presentación</h2>
+
+                <p>¿sBuscas un detalle único, especial y hecho con amor?</p>
+
+                <p class="justificado" > En <strong>Artesanías Mousilly</Strong> les ofrecemos bordados personalizados a punto de cruz, hechos totalmente a mano, con la mejor calidad y con diseños únicos y exclusivos que no encontrarás en ningún otro lugar.</p>
+                <p></p>
+                <p class="justificado"> Cada pieza es hecha con dedicación, paciencia y mucho cariño, pensando en ti y en esa persona tan especial a la que quieres sorprender.</p>
+                <p></p>
+                <p class="justificado">Personalízalas a tu gusto, tú eliges el diseño, el color y el mensaje. Podemos bordar desde una toalla de baño, una toalla de cocina, o hasta un detalle para tu mascota.</p>
+                <p></p>
+                <p class="justificado">También hacemos sabanitas para tu bebé, un cuadro para decorar tu hogar, un cojín, un almohadón, un pantalón, y mucho más.</p>
+
+                <p class="justificado">Aquí no hay límites, <strong><em>tú pones la idea y nosotros te ayudamos a realizarla.</em></strong></p>
+
+                <p class="justificado">Perfecto para regalar en cumpleaños, baby shower, aniversarios, Navidad, Día de las Madres, o simplemente para consentirte a ti misma.</p>
+
+                <p class="justificado">Porque lo hecho a mano tiene más valor, más historia y más corazón.</p>
+
+                <p><strong><em>Artesanías Mousilly, donde tus ideas se convierten en bordados.</em></strong></p>
+            </section>
+
+            <section>
+                <h2 id="seccion2">Materiales </h2>
+
+                <p><strong><em>La calidad también se borda a mano.</Strong></em></p>
+                <p class="justificado">Seleccionamos las telas o toallas al tamaño y color de tu elección, porque sabemos que cada detalle cuenta. También nos acoplamos a tu presupuesto, sin bajar la calidad de nuestro trabajo.</p>
+                <p class="justificado">Utilizamos tela de cuadrillé importada de la más alta calidad, suave, resistente y perfecta para que tu bordado quede bien definido y con un acabado muy bonito.</p>
+                <p class="justificado">Trabajamos con hilo DMC y Anchor, de las mejores marcas, que no se despintan ni se decoloran con el tiempo. Tus colores seguirán viéndose vivos y hermosos aunque pasen los años y las lavadas.</p>
+                <p class="justificado">También trabajamos tiras bordadas y pasaliston al tamaño y color que se requiera, para que puedas combinarlo con tu pieza.</p>
+                <p>A continuación dejare un ejemplo de una toalla para manos:</p>
+                <img src="Toalla pro.jpeg"alt="Ejemplo" width="150" height="150">
+
+                <br>
+            
+            </section>
+
+            <section>
+                <h2 id="seccion3">Creación</h2>
+
+                <p class="justificado">Cada pieza tiene su propio proceso, porque no hacemos bordados en serie. Cada trabajo se hace desde cero, pensando en ti, en tu idea y en la persona a la que se lo vas a regalar. Así es como creamos tu pieza:</p>
+                <dl>
+                    <dt>Paso 1:</dt>
+                    <dd ><p class="justificado">Seleccionamos el diseño, la tela o toalla, los hilos, la tela que se va a bordar, así como su tira bordada, pasalistón y listones.
+
+                    Tú nos dices qué idea tienes, qué colores te gustan, para quién es y para qué ocasión, y nosotros te ayudamos a elegir la mejor combinación. Buscamos el tamaño y el color exacto que necesitas, y nos acoplamos a tu presupuesto, sin bajar la calidad.
+
+                    Este es el paso más importante, porque aquí es donde tu idea empieza a tomar forma.
+                </p>
+                </dd>
+                    <p>Ejemplo:</p>
+                    <img src="diseño.jpeg" alt="Ejemplo diseño"height="200" width="200">
+
+
+                    <dt>Paso 2:</dt>
+                        <dd><p class="justificado">Una vez que ya tenemos todo seleccionado, se borda el diseño elegido a punto de cruz, puntada por puntada, totalmente a mano.
+
+                        Este es el trabajo que más tiempo y dedicación lleva, pero también es el que le da todo el valor a tu pieza. Cada puntada se hace con paciencia y cuidado, para que el dibujo quede bien definido, limpio, parejo y con los colores bien vivos.
+
+                        Aquí es donde se nota la diferencia de lo hecho a mano, ningún bordado queda igual a otro, porque cada uno lleva su tiempo y su historia.
+                    </p></dd>
+                    <p>Ejemplo:</p>
+                    <img src="proceso.jpeg" alt="proceso" height="200" width="200">
+
+                    <dt>Paso 3:</dt>
+                    <dd><p class="justificado">Una vez que tengamos terminado el bordado, se une con la máquina el bordado a la pieza y se le pone su pasalistón y su tira bordada.
+
+                    En este paso revisamos que todo quede bien cosido, bien centrado y con un acabado bonito y resistente. Le ponemos los detalles finales, el pasalistón, los listones y la tira bordada que elegiste, para que tu pieza se vea completa, elegante y lista para lucir.
+
+                    Cuidamos cada terminación para que no solo se vea bonita, sino que también te dure mucho tiempo.
+                </p>
+            </dd>
+            <p>Ejemplo:</p>
+                <img src="resultado.jpeg" alt="Resultado" height="200" width="200">
+
+                <dt>Paso 4:</dt>
+                <dd><p class="justificado">Por último, se empaqueta y se entrega al cliente.
+
+                Empacamos tu pieza con mucho cuidado para que llegue en perfecto estado, limpia, protegida y lista para regalar. Si es un regalo, queda lista para entregar y sorprender a esa persona especial.
+
+                Y lo mejor de todo, cuando abres tu pedido, sabes que tienes en tus manos algo único, hecho solo para ti, con materiales de calidad y con mucho corazón.
+            </p>
+        </dd>
+        <p>Ejemplo:</p>
+        <img src="Empaquetado.jpg" alt="Empaquetado" width="200" height="200">
+
+
+                </dl>
+
+            </section>
+
+            <section>
+                <h2 id="seccion4">Proyectos más destacables</h2>
+                <ul>
+                    <li><strong>Cojines Decorativos</strong> </li>
+                    <p>Set de 3 cojines bordados a mano a punto de cruz, cada uno con su propio diseño y su propio significado</p>
+                    <img src="Cojines.jpeg" alt="Cojines" width="200" height="200">
+
+                    <li><strong>Set para Primera Comunión</strong></li>
+                    <p>Uno de nuestros trabajos más especiales y delicados. Set en blanco y dorado para Primera Comunión, con el Espíritu Santo bordado en punto de cruz.</p>
+                    <img src="Juego de primera comunion.jpeg" alt="Pc" width="200" height="200">
+
+                    <li><strong>Toallas de Baño para Mascotas</strong></li>
+                    <p>Son suaves, resistentes y no se despintan con las lavadas. Porque ellos también merecen su toalla con su nombre.</p>
+                    <img src="Toallas mascotas.jpeg" alt="pets" width="200" height="200">
+
+                    <li><strong>Toallas de Cocina Colgantes</strong></li>
+                    <p>Trio de toallas de cocina colgantes, muy prácticas y muy bonitas.</p>
+                    <img src="Toallas de cocina colgantes.jpeg" alt="tcc" width="200" height="200">
+
+                    <li><strong>Cuadro Hello Kitty</strong></li>
+                    <p>Cuadro bordado a mano de Hello Kitty, en tonos rosas y con marco rosa.</p>
+                    <img src="Cuadro de Hello Kitty.jpeg"alt="chk" width="200" height="200">
+
+                    <li><strong>Toallas de Cocina </strong></li>
+                    <p>Par de toallas de cocina para las amantes del café y lo dulce.</p>
+                    <img src="Toalla de cocina.jpeg" alt="tc" width="200" height="200">
+
+                    <li><strong> Sabanita para Bebé</strong></li>
+                    <p>Sabanita para bebé con el trencito de animalitos bordado a mano.
+                     Lleva su funda a juego con el mismo diseño.</p>
+                    <img src="Cobija y a.jpeg" alt="Pc" width="200" height="200">
+
+                    <li><strong> Cobijita para Bebé</strong></li>
+                    <p>Cobijita para bebé bordado a mano.
+                     Lleva su cojin a juego con el mismo diseño.</p>
+                    <img src="Cobija bebé.jpeg" alt="Pc" width="200" height="200">
+
+                    <li><strong> Pantalón personalizado</strong></li>
+                    <p>Uno de los proyectos <strong>personales</strong> más elaborados que hemos hecho, actualmente es un proyecto que no está a la venta, pero que nos enorgullece haberlo hecho.</p>
+                    <img src="Pantalón.jpg" alt="Pc" width="200" height="500">
+                </ul>
+
+
+                <br><br>
+
+            </section>
+        </main>
+
+        <footer>
+            <p>Ariadna Villafaña - Programación 5-A</p>
+            <p>© 2026 Artesanias Mousilly</p>
+            <p>Contactenos a:</p>
+            <p> artesaniasmousilly2026@gmail.com</p>
+        </footer>
+
+    </div>
+</body>
+</html>
